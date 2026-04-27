@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ratna Sai Hema | Portfolio</title>
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+h1, h2 {
+  font-family: 'Playfair Display', serif;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)),
+  url('https://images.unsplash.com/photo-1518770660439-4636190af475');
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+.btn {
+  padding: 10px 20px;
+  margin: 10px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.primary {
+  background: #38bdf8;
+  color: black;
+}
+
+.outline {
+  border: 1px solid #38bdf8;
+  color: #38bdf8;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: center;
+  background: #1e293b;
+  padding: 12px;
+  position: sticky;
+  top: 0;
+}
+
+.navbar a {
+  margin: 0 15px;
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+/* SECTIONS */
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.box {
+  max-width: 700px;
+  margin: auto;
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+/* PROJECTS */
+.grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+/* SKILLS */
+.skills-box span {
+  display: inline-block;
+  margin: 10px;
+  padding: 10px 15px;
+  background: #38bdf8;
+  color: black;
+  border-radius: 5px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #1e293b;
+}
+</style>
+
+</head>
+<body>
+
+<header class="hero">
+  <div>
+    <h1>Ratna Sai Hema</h1>
+    <p>Electronics Engineering Student | IoT & Embedded Systems Enthusiast</p>
+
+    <div>
+      <a href="#projects" class="btn primary">View Projects</a>
+      <a href="resume.pdf" class="btn outline" download>Download Resume</a>
+    </div>
+  </div>
+</header>
+
+<nav class="navbar">
+  <a href="#about">About</a>
+  <a href="#projects">Projects</a>
+  <a href="#skills">Skills</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about" class="section">
+  <div class="box">
+    <h2>About Me</h2>
+    <p>
+      I am a BTech Electronics Engineering student passionate about IoT and embedded systems.
+      I enjoy building real-world solutions such as smart monitoring systems and safety-based innovations.
+    </p>
+  </div>
+</section>
+
+<section id="projects" class="section">
+  <h2>Projects</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>IoT Weather Monitoring System</h3>
+      <p>Real-time monitoring of temperature and humidity using sensors.</p>
+    </div>
+
+    <div class="card">
+      <h3>Accident Detection System</h3>
+      <p>Detects accidents and sends alerts with GPS location.</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="section">
+  <h2>Skills</h2>
+
+  <div class="skills-box">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>IoT</span>
+    <span>Embedded Systems</span>
+    <span>Python</span>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <div class="box">
+    <h2>Contact</h2>
+    <p>Email: ratnasaihema@gmail.com</p>
+    <p>
+      <a href="https://www.linkedin.com/in/ratna-saihema-a29372326" target="_blank">LinkedIn</a> |
+      <a href="https://github.com/ratnasaihema-gif" target="_blank">GitHub</a>
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Ratna Sai Hema</p>
+</footer>
+
+<script>
+document.querySelectorAll('.navbar a').forEach(link => {
+  link.addEventListener('click', function(e) {
+    e.preventDefault();
+    document.querySelector(this.getAttribute('href')).scrollIntoView({
+      behavior: 'smooth'
+    });
+  });
+});
+</script>
+
+</body>
+</html>
